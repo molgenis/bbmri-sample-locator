@@ -56478,6 +56478,15 @@
         "infoButtonText": [
           "Date of diagnosis represents the date when the donor was diagnosed."
         ]
+      },
+      {
+        "key": "genomic_variant",
+        "name": "Variant chr:position:ref:alt (GRCh38)",
+        "fieldType": "string",
+        "type": "EQUALS",
+        "infoButtonText": [
+          "Finds donors who carry exactly this variant. Enter the chromosome, position, reference bases and alternate bases as in a VCF file on GRCh38, for example chr19:44908684:T:C. Sites that cannot search variants give no count."
+        ]
       }
     ]
   },
